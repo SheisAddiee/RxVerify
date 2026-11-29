@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "RxVerify",
+    "slug": "rxverify",
+    "version": "1.0.0",
+    "description": "Check whether a medicine is registered with NAFDAC by reading the registration number off its pack.",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "rxverify",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#F5F7F6"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mohdnas.rxverify"
+    },
+    "android": {
+      "package": "com.mohdnas.rxverify",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/adaptive-icon.png",
+        "backgroundColor": "#F5F7F6"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "RxVerify",
+      "shortName": "RxVerify",
+      "description": "Check whether a medicine is registered with NAFDAC.",
+      "themeColor": "#0B6E4F",
+      "backgroundColor": "#F5F7F6",
+      "lang": "en"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "RxVerify uses the camera to photograph the NAFDAC number on a medicine pack.",
+          "photosPermission": "RxVerify reads the NAFDAC number from a photo of a medicine pack."
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
