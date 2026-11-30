@@ -1,3 +1,5 @@
+import { describe, expect, it } from 'vitest';
+
 import { extractNrns, isValidNrn, normalizeNrn } from '../nrn';
 
 describe('normalizeNrn', () => {
